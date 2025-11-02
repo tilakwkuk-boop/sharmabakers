@@ -50,29 +50,14 @@ const Footer = ({ onNavigate }: FooterProps) => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
           <button
             onClick={handleHomeClick}
-            className="text-left hover:opacity-80 transition-opacity"
+            className="text-left hover:opacity-90 transition-opacity"
           >
-            <div className="flex items-center space-x-3 mb-4">
-              <div className="text-amber-300">
-                <svg
-                  width="32"
-                  height="32"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                  <path d="M3 3v5h5" />
-                  <path d="M12 7v5l4 2" />
-                </svg>
-              </div>
-              <div>
-                <h3 className="text-2xl font-serif font-bold">Sharma Bakers</h3>
-                <p className="text-amber-300 text-sm">Since 2020</p>
-              </div>
+            <div className="mb-4">
+              <img
+                src="/logo.svg"
+                alt="Sharma Bakers Logo"
+                className="h-16 w-auto mb-3"
+              />
             </div>
             <p className="text-amber-100 leading-relaxed">
               Baking Happiness Since 2020

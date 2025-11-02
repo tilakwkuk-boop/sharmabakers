@@ -71,30 +71,13 @@ const Header = ({ onNavigate }: HeaderProps) => {
         <div className="flex items-center justify-between">
           <button
             onClick={handleHomeClick}
-            className="flex items-center space-x-3 hover:opacity-80 transition-opacity"
+            className="flex items-center space-x-2 hover:opacity-90 transition-opacity"
           >
-            <div className="text-amber-600">
-              <svg
-                width="32"
-                height="32"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                <path d="M3 3v5h5" />
-                <path d="M12 7v5l4 2" />
-              </svg>
-            </div>
-            <div>
-              <h1 className="text-2xl font-serif font-bold text-amber-900">
-                Sharma Bakers
-              </h1>
-              <p className="text-xs text-amber-700 -mt-1">Since 2020</p>
-            </div>
+            <img
+              src="/logo.svg"
+              alt="Sharma Bakers Logo"
+              className="h-12 w-auto"
+            />
           </button>
 
           <nav className="hidden lg:flex items-center space-x-8">
