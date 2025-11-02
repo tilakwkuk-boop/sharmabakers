@@ -10,6 +10,7 @@ import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
 import AboutPage from './components/AboutPage';
 import MenuPage from './components/MenuPage';
+import ContactPage from './components/ContactPage';
 
 function App() {
   const [currentPage, setCurrentPage] = useState('home');
@@ -30,6 +31,17 @@ function App() {
       <div className="min-h-screen bg-amber-50">
         <Header onNavigate={setCurrentPage} />
         <MenuPage />
+        <Footer onNavigate={setCurrentPage} />
+        <WhatsAppButton />
+      </div>
+    );
+  }
+
+  if (currentPage === 'contact-full') {
+    return (
+      <div className="min-h-screen bg-amber-50">
+        <Header onNavigate={setCurrentPage} />
+        <ContactPage />
         <Footer onNavigate={setCurrentPage} />
         <WhatsAppButton />
       </div>

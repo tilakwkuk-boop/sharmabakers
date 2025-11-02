@@ -36,6 +36,14 @@ const Footer = ({ onNavigate }: FooterProps) => {
     }
   };
 
+  const handleContactClick = () => {
+    if (onNavigate) {
+      onNavigate('contact-full');
+    } else {
+      scrollToSection('contact');
+    }
+  };
+
   return (
     <footer className="bg-amber-900 text-white">
       <div className="container mx-auto px-4 py-12">
@@ -101,7 +109,7 @@ const Footer = ({ onNavigate }: FooterProps) => {
                 About
               </button>
               <button
-                onClick={() => scrollToSection('contact')}
+                onClick={handleContactClick}
                 className="text-left text-amber-100 hover:text-white transition-colors"
               >
                 Contact

@@ -52,6 +52,15 @@ const Header = ({ onNavigate }: HeaderProps) => {
     setIsMenuOpen(false);
   };
 
+  const handleContactClick = () => {
+    if (onNavigate) {
+      onNavigate('contact-full');
+    } else {
+      scrollToSection('contact');
+    }
+    setIsMenuOpen(false);
+  };
+
   return (
     <header
       className={`fixed w-full top-0 z-50 transition-all duration-300 ${
@@ -120,7 +129,7 @@ const Header = ({ onNavigate }: HeaderProps) => {
               Gallery
             </button>
             <button
-              onClick={() => scrollToSection('contact')}
+              onClick={handleContactClick}
               className="text-gray-700 hover:text-amber-600 transition-colors font-medium"
             >
               Contact
@@ -188,7 +197,7 @@ const Header = ({ onNavigate }: HeaderProps) => {
                 Gallery
               </button>
               <button
-                onClick={() => scrollToSection('contact')}
+                onClick={handleContactClick}
                 className="text-left text-gray-700 hover:text-amber-600 transition-colors font-medium py-2"
               >
                 Contact
